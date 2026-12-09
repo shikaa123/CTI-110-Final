@@ -7,3 +7,8 @@ window.onclick = function(event) {
     spoilerWarning.style.display = "none";
   }
 }
+
+function showStone(id) {
+  document.getElementById("stones").style.display = "none";
+  document.getElementById(id).style.display = "flex";
+}
