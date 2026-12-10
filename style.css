@@ -296,6 +296,10 @@ button:hover {
   transform: translateX(-50%);
 }
 
+.tick:hover {
+  transform: translateX(-50%) scale(1.05);
+}
+
 .mark {
   display: block;
   width: 3px;
