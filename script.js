@@ -81,3 +81,8 @@ function changeSlide(step) {
 if (document.querySelector(".carousel")) {
   changeSlide(0);
 }
+
+// show the text box for the marker you clicked
+function showPlace(id) {
+  document.getElementById(id).style.display = "block";
+}

@@ -400,3 +400,31 @@ button:hover {
   height: 100%;
   object-fit: cover;
 }
+
+.space {
+  display: flex;
+}
+
+.globe {
+  position: relative;
+  width: 40%;
+}
+
+.globe-img {
+  width: 100%;
+}
+
+.marker {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10%;
+  transform: translate(-50%, -100%);
+}
+
+.place {
+  display: none;
+  flex: 1;
+  border: 2px solid #e3b677;
+  color: #e3b677;
+}
