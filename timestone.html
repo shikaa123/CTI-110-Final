@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Time Stone</title>
+</head>
+<body>
+    <div class="timeline">
+        <button onclick="move(-1)">&lt;</button>
+
+        <div class="line">
+            <button class="tick" onclick="showEvent(0)"><span class="mark"></span>DATE1</button>
+            <button class="tick" onclick="showEvent(1)"><span class="mark"></span>DATE2</button>
+            <button class="tick" onclick="showEvent(2)"><span class="mark"></span>DATE3</button>
+            <button class="tick" onclick="showEvent(3)"><span class="mark"></span>DATE4</button>
+            <button class="tick" onclick="showEvent(4)"><span class="mark"></span>DATE5</button>
+            <button class="tick" onclick="showEvent(5)"><span class="mark"></span>DATE6</button>
+
+            <div class="event" id="event0">
+                <h3>DATE1</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+
+            <div class="event" id="event1">
+                <h3>DATE2</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+
+            <div class="event" id="event2">
+                <h3>DATE3</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+
+            <div class="event" id="event3">
+                <h3>DATE4</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+
+            <div class="event" id="event4">
+                <h3>DATE5</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+
+            <div class="event" id="event5">
+                <h3>DATE6</h3>
+                <p>SOMETHING HAPPENS</p>
+            </div>
+        </div>
+
+        <button onclick="move(1)">&gt;</button>
+    </div>
+</body>
+</html>
