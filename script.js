@@ -1,22 +1,27 @@
 var spoilerWarning = document.getElementById("spoilerWarning");
 
+// show it when the page loads but only on pages that have it
 if (spoilerWarning) {
   spoilerWarning.style.display = "block";
 }
 
+// hide spoiler box when you click on it
 if (spoilerWarning) {
   spoilerWarning.onclick = function() {
     spoilerWarning.style.display = "none";
   }
 }
 
+// hide all six stones and show the one you clicked
 function showStone(id) {
   document.getElementById("stones").style.display = "none";
   document.getElementById(id).style.display = "flex";
 }
 
+// the first date showing on the timeline
 var start = 0;
 
+// show 5 dates at a time and space them out on the line
 function showYears() {
   var ticks = document.querySelectorAll(".tick");
   for (var i = 0; i < ticks.length; i++) {
@@ -29,6 +34,7 @@ function showYears() {
   }
 }
 
+// hide every info box
 function hideEvents() {
   var boxes = document.querySelectorAll(".event");
   for (var i = 0; i < boxes.length; i++) {
@@ -36,6 +42,7 @@ function hideEvents() {
   }
 }
 
+// show the info box for the date you clicked, right above it
 function showEvent(i) {
   hideEvents();
   var box = document.getElementById("event" + i);
@@ -43,6 +50,7 @@ function showEvent(i) {
   box.style.display = "block";
 }
 
+// slide the dates left or right when you click < or >
 function move(step) {
   var ticks = document.querySelectorAll(".tick");
   var next = start + step;
@@ -53,12 +61,15 @@ function move(step) {
   }
 }
 
+// set up the dates when the timeline page loads
 if (document.querySelector(".timeline")) {
   showYears();
 }
 
+// which character is showing
 var slide = 0;
 
+// hide the current character, move to the next one, and show it
 function changeSlide(step) {
   var slides = document.querySelectorAll(".holo");
   slides[slide].style.display = "none";
@@ -66,6 +77,7 @@ function changeSlide(step) {
   slides[slide].style.display = "flex";
 }
 
+// show the first character when the page loads
 if (document.querySelector(".carousel")) {
   changeSlide(0);
 }
