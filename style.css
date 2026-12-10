@@ -115,13 +115,6 @@ button {
   visibility: visible;
   transform: translateX(-50%) translateY(-5px);
 }
-#soul {
-  position: absolute;
-  width: 6%;
-  height: 4%;
-  opacity: 0;
-}
-
 #soul { 
   left: 31.4%; 
   top: 20.1%; 
@@ -313,16 +306,52 @@ button {
   color: #e3b677;
 }
 
+
+/* Soul Stone HTML */
 .carousel {
   display: flex;
   align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 720px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.carousel button {
+  background-color: #440f69;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 2px solid #f59e0b;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel button:hover {
+  background-color: #f59e0b;
+  color: #440f69;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 .holo {
   display: none;
+  position: relative;
   flex: 1;
-  border: 2px solid #e3b677;
-  color: #e3b677;
+  max-width: 560px;
+  min-height: 250px;
+  padding: 46px 24px 24px;
+  gap: 20px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%);
+  color: #fff;
+  border: 2px solid #fff;
+  overflow: hidden;
+  box-sizing: border-box;
+
 }
 
 .holo-side {
@@ -335,6 +364,15 @@ button {
 }
 
 .holo-pic {
-  width: 25%;
+  width: 50%;
+  height: 220px; 
+  padding: 6px;  
+  box-sizing: border-box;
+  overflow: hidden;
 }
 
+.holo-pic img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
