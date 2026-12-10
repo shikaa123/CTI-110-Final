@@ -234,6 +234,7 @@ button:hover {
   flex: 1;
   display: flex;
   align-items: center;
+  align-self: flex-start;
 }
 
 .chart-area {
@@ -243,8 +244,20 @@ button:hover {
 .bars {
   display: flex;
   align-items: flex-end;
+  gap: 20px;
   border-left: 2px solid #e3b677;
   border-bottom: 2px solid #e3b677;
+}
+
+.bars > div {
+  position: relative;
+  width: 130px;
+}
+
+.label {
+  position: absolute;
+  top: 100%;
+  left: 0;
 }
 
 .bar {
