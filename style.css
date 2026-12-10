@@ -330,3 +330,12 @@ button {
   width: 25%;
 }
 
+
+.credits {
+  color: white;
+  padding: 20px;
+}
+
+.credits a {
+  color: #e3b677;
+}
