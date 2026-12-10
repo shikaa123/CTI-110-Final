@@ -26,12 +26,19 @@ body {
 
 button {
   background-color: #5032ac;
+  border-color:#e3b677;
   color:#e3b677;
   border-radius: 3px;
   border-style: none;
   font-size: 20px;
 }
 
+button:hover {
+  background-color:#e3b677;
+  color: #440f69;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
 
 
 .navbar {
