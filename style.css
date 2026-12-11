@@ -477,3 +477,30 @@ button:hover {
   color: #8000ff;
   text-decoration: underline;
 }
+.space {
+  display: flex;
+}
+
+.globe {
+  position: relative;
+  width: 40%;
+}
+
+.globe-img {
+  width: 100%;
+}
+
+.marker {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10%;
+  transform: translate(-100%, -100%);
+}
+
+.place {
+  display: none;
+  flex: 1;
+  border: 2px solid #e3b677;
+  color: #e3b677;
+}
