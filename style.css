@@ -217,55 +217,110 @@ button:hover {
 
 .dashboard {
   color: #e3b677;
+  padding: 20px;
+}
+
+.dashboard h2{
+  border-bottom: 2px solid #ae00ff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 3rem;
 }
 
 .dash-row {
   display: flex;
+  gap: 20px;
 }
 
 .dash-info {
   flex: 1;
+  min-width: 0;
 }
 
 .box {
+  border: 2px solid #ae00ff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.box h3 {
+  color: #ae00ff;
+  text-align: center;
+  padding-bottom: 5px;
+}
+
+.box h4 {
+  color: #c1121f;
+  margin-bottom: 10px;
+}
+
+.box p{
+  line-height: 1.5;
+}
+
+.box hr {
+  border: 0;
+  border-top: 1px solid #ae00ff;
+  margin: 20px 0;
+}
+.dash-info > .dash-row .box {
   flex: 1;
-  border: 1px solid #e3b677;
 }
 
 .chart {
   flex: 1;
+  min-width: 0;
   display: flex;
-  align-items: center;
-  align-self: flex-start;
+  flex-direction: column;
+  border: 2px solid #ae00ff;
+  padding: 15px;
+
 }
 
+.chart p {
+  text-align: center;
+  margin-top: 0;
+}
 .chart-area {
-  flex: 1;
+  width: 100%;
+  padding-top: 20px;
 }
 
 .bars {
   display: flex;
   align-items: flex-end;
+  justify-content: space-around;
   gap: 20px;
+  height: 300px;
   border-left: 2px solid #e3b677;
   border-bottom: 2px solid #e3b677;
+  padding: 0 10px;
 }
 
 .bars > div {
-  position: relative;
-  width: 130px;
-}
-
-.label {
-  position: absolute;
-  top: 100%;
-  left: 0;
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
 }
 
 .bar {
-  width: 35px;
+  width: 45px;
+  max-width: 100%;
   background-color: #c1121f;
 }
+
+.label {
+  font-size: 14px;
+  min-height: 20px;
+}
+
 
 .grid {
   display: grid;
