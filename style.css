@@ -521,7 +521,7 @@ button:hover {
 
 .place img{
   width: 100%;
-  height: 250px;
+  height: 70%;
   object-fit: cover;
 }
 
