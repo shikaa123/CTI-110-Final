@@ -86,3 +86,18 @@ if (document.querySelector(".carousel")) {
 function showPlace(id) {
   document.getElementById(id).style.display = "block";
 }
+
+function showPlace(placeName) {
+  // Hide all the locations
+  const places = document.querySelectorAll('.place');
+  places.forEach(place => {
+    place.style.display = 'none';
+  });
+
+  // Show the location that is selected
+  const selectedPlace = document.getElementById(placeName);
+
+  if (selectedPlace) {
+    selectedPlace.style.display = 'block';
+  }
+}
