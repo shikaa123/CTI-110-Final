@@ -495,7 +495,7 @@ button:hover {
   left: 50%;
   top: 50%;
   width: 10%;
-  transform: translate(-100%, -100%);
+  transform: translate(-50%, -100%);
 }
 
 .place {
